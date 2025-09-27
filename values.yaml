@@ -1,0 +1,12 @@
+replicaCount: 1
+
+labels:
+  app: my-app
+  tier: backend
+
+resources:
+  limits:
+    cpu: 100m
+  requests:
+    cpu: 50m
+    memory: 128Mi
